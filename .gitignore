@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+.env
+__pycache__/
+
+# Node.js dependencies
+node_modules/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE files (e.g., from VS Code)
+.vscode/
